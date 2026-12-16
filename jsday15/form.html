@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+ <h3>Welcome Stranger</h3>
+
+    <br>
+
+    <form id="myForm">
+
+        <div class="inputs">
+
+            <input type="text" id="firstName" placeholder="First Name">
+
+            <input type="text" id="lastName" placeholder="Last Name">
+
+        </div>
+
+        <br><br>
+
+        <h3>Names</h3>
+
+        <ul id="nameList"></ul>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+
+    <script>
+
+        let form = document.getElementById("myForm");
+
+        form.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            let first = document.getElementById("firstName").value;
+
+            let last = document.getElementById("lastName").value;
+
+            if (first === "" || last === "") {
+                
+            }
+
+            else {
+
+                let fullName = first + " " + last;
+
+                let li = document.createElement("li");
+
+                li.innerText = fullName;
+
+                document.getElementById("nameList").append(li);
+
+            }
+
+        });
+
+    </script>
+
+
+</body>
+</html> 

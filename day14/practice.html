@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>click button</title>
+</head>
+<body>
+     <p id="text">This is magical text</p>
+    <button onclick="btnclick()">change color</button>
+    <button onclick="logiIn()">change background</button>
+    <button onclick="changeBtn()">change font size</button>
+
+
+
+<script>
+
+ function btnclick() {
+    console.log("you click me");
+    let textEl = document.querySelector("#text");
+    textEl.innerText = "welcome manisha"; 
+    textEl.style.color = "indigo";
+ }
+   function logiIn() {
+    console.log("you click me");
+    let textEl = document.querySelector("#text");
+    textEl.innerText = "welcome sujita";
+    textEl.style.backgroundColor = "yellow";
+   }
+
+   function changeBtn() {
+    console.log("you click me");
+    let textEl = document.querySelector("#text");
+    textEl.innerText = "welcome saksham";
+    textEl.style.fontSize = "40px";
+   }
+
+</script>
+
+</body>
+</html>

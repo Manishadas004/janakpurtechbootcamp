@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<h3>Welcome Friend</h3>
+
+<form id="my form">
+    <input type="text" id="First name" placeholder="Enter your name">
+    <br><br>
+    <input type="text" id="Last name" placeholder="Enter your last name">
+    <br><br>
+    
+    <button type="submit"> Submit</button>
+</form>
+
+<h3>Names</h3>
+
+<ul id="Namelist"></ul>
+
+
+
+
+<script>
+
+
+let Names = ["manisha", "sujita", "saksham"]
+
+let Names = document.getElementById("Namelist");
+
+names.forEach(function(Name) {
+
+    let li = document.createElement("li");
+
+li.innerText = name;
+
+NameEl.appendChild(li);
+    
+});
+document.getElementById("myForm").addEventListener("submit", function(event) {
+
+event.preventDefault();
+
+let first = document.getElementById("firstName").value;
+let last = document.getElementById("lastName").value;
+
+if (first === "" || last === "") {
+    alert("Please enter both names");
+}
+ 
+
+</script>
+</body>
+</html>

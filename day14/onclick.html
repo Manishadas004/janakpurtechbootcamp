@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>click button</title>
+</head>
+<body>
+    <p id="text">i am manisha</p>
+    <button onclick="btnclick()">Click me</button>
+
+
+    <script>
+        
+        function btnclick(){
+            console.log("you click me");
+            let textE1 = document.querySelector("#text")
+            textE1.innerText = "welcome dear"
+            textE1.style.color = "pink"
+        }
+
+    </script>
+
+</body>
+</html>

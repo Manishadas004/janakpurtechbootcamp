@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Id Card</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #d9fffd;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .card{
+            width: 350px;
+            background-color: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 5px 8px 12px rgb(0,0,0,0,25);
+        }
+        .card img{
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 2px solid #333;
+            object-fit: cover;
+            margin-bottom: 20px;
+
+        }
+        .card p{
+            font-size: 28px;
+           
+           color: #333;
+            margin-bottom: 15px;
+        }
+        .card h3{
+            font-size: 18px;
+             color: gray;
+             font-weight: normal;
+             margin-bottom: 18px;
+
+        }
+        .card p{
+            font-size: 17px;
+            color: gray;
+            margin-bottom: 25px;
+        }
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+        .buttons a{
+            text-decoration: none;
+            padding: 12px 22px;
+            border: 2px solid #087ff5;
+            border-radius: 6px;
+            font-size: 16px;
+            color: #087ff5;
+            transition: 0.3s;
+        } 
+        .follow{
+            background-color: #2883dd;
+            color: white !important;
+        }
+        .buttons a:hover{
+            background-color: #ffffff;
+            color: white;
+        }
+            </style>
+
+</head>
+<body>
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkaYsQemkUYSTZRD1zhx95Rr3Le5TF8RhLmAymPgy_TQ&s=10" alt="profile picture">
+        <h1>Manisha Das</h1>
+        <h3>Web Developer</h3>
+        <p>Location: Janakpur, Nepal</p>
+        <div class="buttons">
+            <a href="#" class="follow">Follow</a>
+            <a href="mailto: manishakumaridas370@gmail.com">Message</a>
+        </div>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Id Card</title>
+    <style>
+        *{ 
+            margin: 0;
+            padding: o;
+            box-sizing: border-box;
+
+        }
+        body{
+            background: #5561af;
+            display:flex;
+            font-family: Arial, sans-serif;
+            justify-content: center;
+            align-items: center;
+
+            min-height: 100vh;
+        }
+        .id-card{
+            width: 350px;
+            height: 540px;
+            background: rgb(226, 163, 163);
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 5px 20px #555;
+        }
+        /* Top Design */
+        .top{
+            height: 100px;
+            background: #002634;
+            color: white;
+            padding: 35px;
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 3px;
+         border-bottom-right-radius: 80px;
+
+        }
+        .top::after{
+            content: "";
+            position: absolute;
+            top: 0;
+            right: o;
+            width: 80px;
+            height: 35px;
+            background: #687183;
+        }
+        /* profile */
+        .profile{
+            text-align: center;
+            margin-top: 20px;
+            position: relative;
+            z-index: 2;
+
+
+        }
+        .profile img{
+            width: 140px;
+            height: 140p;
+            object-fit: cover;
+            border: 5px solid #d3c8c8;
+            border-radius: 50%;
+        }
+        .profile h2{
+            color: #161c29;
+            margin-top: 12px;
+            font-size: 24px; 
+        }
+        .profile p{
+            color: rgb(73, 56, 56);
+            letter-spacing: 3px;
+            margin-top: 8px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        /* Details  */
+        .details{
+            margin: 40px25px;
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            font-weight: bold;
+
+        }
+        .details hr{
+            width: 100px;
+            margin: 0
+            auto30px;
+            border: 1px solid rgb(250, 159, 159);
+
+        }
+        .details p{
+            font-size: 16px;
+            color: #011425;
+            margin: 6px 0;
+
+        }
+        /* Bottom Design  */
+        .bottom{
+            position: absolute;
+            bottom: 0;
+            height: 75px;
+            width: 100%;
+            background: #002642;
+            border-top-left-radius: 80px;
+            z-index: 1;
+        }
+        .bottom::before{
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 90px;
+            height: 65px;
+            background: #5681d9;
+            border-top-right-radius: 70px;
+        }
+        .bottom::after{
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 35px;
+            background: white;
+            transform: skew(-45deg);
+            transform-origin: bottom;
+        }
+        .photo{
+            margin-top: 14px;
+        }
+        .divider{
+            margin: 10px auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="id-card"> 
+    <div class="top">
+        COMPANY NAME
+    </div>
+    <div class="profile">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwSfeh_lkJx6S_rvzNJAkQgzOfDweBX8igOPBrJRrRgQ&s=10" alt="">
+        <h2>Manisha Kumari Das</h2>
+            <p>WEB DEVELOPER</p>
+        </div>
+        <div class="details">
+            <hr>
+            <p>ID NO: 20261122</p>
+            <p>DOB:03/05/2004</p>
+            <P>Email: manishakumaridas370@gmail.com</P>
+            <p>phone no: +9779824816308</p>
+        </div>
+        <div class="bottom"></div>
+        </div
+
+    </div>
+</body>
+</html>

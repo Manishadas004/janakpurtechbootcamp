@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>layout</title>
+
+
+
+    <style>
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+    
+   body{
+    font-family: Arial, sans-serif;
+   }
+
+   header{
+    display: flex;
+    background-color: indigo;
+    color: white;
+    gap: 5px;
+     justify-content: space-between;
+     align-items: center;
+     padding: 20px,40px;
+   }
+
+   nav{
+   display: flex;
+   gap: 25px;
+   }
+   nav a{
+    color: white;
+    text-decoration: none;
+   }
+
+   .welcome{
+    text-align: center;
+    padding: 60px;
+    background-color: slategray;
+   }
+
+   .boxes{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+
+   }
+    .box{
+        height: 150px;
+        width: 200px;
+        background-color: blueviolet;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+    }
+
+    footer{
+        display: flex;
+        background-color: palevioletred;
+        text-align: center;
+        color: white;
+        padding: 25px;
+    }
+   
+       
+    </style>
+</head>
+
+
+
+<body>
+<header>
+    <h2>Logo</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">skills</a>
+        <a href="#">services</a>
+        <a href="#">about</a>
+    </nav>
+</header>
+
+<section class="welcome">
+    <h1>welcome to my websites</h1>
+</section>
+ 
+<section class="boxes">
+    <div class="box">box 1</div>
+    <diV class="box">box 2</diV>
+    <diV class="box">box 3</diV>
+</section>
+
+<footer>
+    footer
+</footer>
+
+</body>
+</html>

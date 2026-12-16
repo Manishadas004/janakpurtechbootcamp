@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+    <input type="text" placeholder="Enter your name">
+    <br>
+   <br>
+    <input type="submit" value="submit">
+     </form>
+     <h1>Names</h1>
+     <ol id="Namelist">
+
+     </ol>
+
+
+
+
+     <script>
+        
+
+     let Names = ["Manisha", "Sujita", "Saksham","Shubham"]
+
+     let NameEl = document.getElementById("Namelist");
+     Names.foreach(el => {
+        console.log(el);
+
+        let liEl = document.createElement("li");
+        liEl.inerText = el;
+        NameEl.append(liEl);
+     })
+
+     </script>
+</body>
+</html>

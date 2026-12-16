@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <!-- --> <!-- <p id="text">this is manisha</p> 
+    -->
+  <!-- <button onclick="btnclick()">click me</button> --> 
+   <h1>Names</h1>
+   <ol id="Namelist"></ol>
+
+
+   <script>
+  
+  let Names = ["manisha", "sujita", "preeti", "anjali", "saksham" ]
+   
+  let NameEl = document.getElementById("Namelist");
+  Names.forEach(el => {
+    console.log(el);
+    
+  
+   let liEl = document.createElement("li");
+   liEl.innerText = el;
+   NameEl.append(liEl);
+   })
+
+   </script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>layout</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        /* .main{
+            padding: 20px;
+            gap: 20px;
+            display: flex;
+            width: 100%;b
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        header{
+         display: flex;
+         background-color: indigo;
+         color: white;
+         justify-content: space-between; */
+         /* align-items: center;
+         gap: 20px;  
+         padding: 20px, 40px; 
+        } */
+
+        /* .left{
+
+        } */
+
+.container{
+    width: 900px;
+    height: 700px;
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(206, 179, 179);
+}
+header {
+    display: flex;
+    height: 200px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: brown;
+    width: 550px;
+
+}
+
+.left{
+    /* width: 50%;
+    height: 100%; */
+    background-color: blueviolet;
+}
+.right{
+    width: 50%;
+    height: 100%;
+    background-color: indianred;
+
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header > Header</header>
+
+       <main>
+        <section>
+            <div class="left"> Left</div>
+            <div class="Right"> Right</div>
+        </section>
+       </main>
+
+       <footer>
+        Footer
+       </footer>
+    </div>
+    
+
+</body>
+</html>

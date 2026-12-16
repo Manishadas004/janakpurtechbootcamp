@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+ 
+
+    <script>
+     let arr = [3, 5, 8, 7];
+     console.log(arr);
+
+     console.log(arr[0]);
+     console.log(arr[2]);
+
+     for (let i = 0; i < 4; i++) {
+        console.log(arr[i]);
+     }
+
+     let arr2 = ["mango", "grapes", "orange", "apple"];
+     console.log(arr2);
+     console.log(arr2.length);
+
+    //  console.log(arr2[1]);
+    //  arr2[1] = "Apple"
+    //  console.log(arr2.[1]);
+
+     arr2.push("grapes");
+     arr2.unshift("watermelon");
+     console.log(arr2);
+     console.log(arr2.length);
+
+     arr2.shift();
+     console.log(arr2);
+     console.log(arr2.length);
+
+// for (let i=0; arr2.length; i++) {
+//     console.log(arr2[i]);
+// }
+
+   let num = [3,4,5,6];
+   let num2 = [7,8,9];
+
+   let fru = ["mango", "grapes", "orange", "apple"]
+   console.log(num.sort((a, b) =>a-b));
+   console.log(fru.sort());
+
+    // Object
+      let product = {
+        name: "del 12 laptop",
+        price: 55000.
+      }
+      
+      console.log(product.name);
+      console.log(product.price);
+      console.log(product["name"]);
+
+      product.brand = "del";
+      console.log(product);
+      
+    //   array of object
+       const products = [
+        { name: "car", price:100000, category:"electronics"
+        
+    }
+         
+       ];
+
+       console.log(products[0].name);
+       console.log(products[0].price);
+       console.log(products[0].category);
+
+
+       console.log("-----------------");
+       console.log(products[0].name);
+       console.log(products[0].price);
+       console.log(products[0].category);
+
+
+       console.log("-----------------");
+       for(let i=0; i<products.length; i++){
+        console.log("products" + products[i].name + " and it's price is " + products[i].price);
+       }
+
+       products.forEach(el => {
+        console.log(el.name);
+       });
+
+       let prod = products.filter(el => el.category == "electronics")
+       console.log(prod);
+
+       let prr = arr2.join(", ");
+       console.log(prr);
+       
+    </script>
+</body>
+</html>

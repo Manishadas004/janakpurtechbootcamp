@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>weather now dashboard</title>
+
+     <script src="https://cdn.tailwindcss.com"></script>
+
+      <link rel="stylesheet"
+
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+     
+<style>
+        body {
+            background: #9c9ceb;
+            font-family: Arial, sans-serif;
+        }
+
+        .weather-card {
+            background: linear-gradient(120deg, #4856d8, #3021a8);
+        }
+
+        .glass {
+            background: rgba(116, 18, 18, 0.12);
+            backdrop-filter: blur(12px);
+        }
+
+        .weather-item {
+            transition: 0.3s;
+        }
+
+        .weather-item:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.18);
+        }
+    </style>
+
+
+
+</head>
+<body class="text-white min-h-screen">
+
+    <div class="max-w-6xl mx-auto px-6 py-8">
+        <div class="max-w-6xl mx-auto px-6py-8">
+
+
+            <header class="flex justify-between items-center mb-12">
+                <h2 class="text-xl fonr-bold"><span class="text-orange-400 text-2xl"></span>
+                    Weather Now
+                </h2>
+                <div class="relative">
+
+                    <button onclick="togglemenu()" class="glass px-5 py-2 rounded-lg"><i class="fa-solid fa-gear"></i>
+                        Units
+                        <i class="fa-solid fa-chevron-down ml-2"></i>
+                     </button>
+                     <div id="unitmenu" class="hidden absolute right-0 mt-3 w-52 bg-gray-800 rounded-xl p-4 z-20 shadow-xl">
+                        <p class="text-gray-400 text-xs mb-2"> Temperature</p>
+
+                    <button onclick="changeUnit('C')"
+                        class="block w-full text-left py-2 hover:text-purple-400">
+                        Celsius (°C)
+                    </button>
+
+                    <button onclick="changeUnit('F')"
+                        class="block w-full text-left py-2 hover:text-purple-400">
+                        Fahrenheit (°F)
+                    </button>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+      
+        <section class="text-center mb-10">
+
+            <h1 class="text-3xl md:text-4xl font-bold mb-8">
+                How's the sky looking today?
+            </h1>
+
+          
+            <div class="flex max-w-xl mx-auto gap-3">
+
+                <div class="flex items-center glass rounded-xl px-4 flex-1">
+
+                    <i class="fa-solid fa-magnifying-glass text-gray-400"></i>
+
+                    <input
+                        id="cityInput"
+                        type="text"
+                        placeholder="Search for a place..."
+                        class="bg-transparent outline-none p-4 w-full text-white">
+
+                </div>
+
+                <button onclick="searchWeather()"
+                    class="bg-indigo-600 hover:bg-indigo-500 px-6 rounded-xl font-semibold transition">
+
+                    Search
+
+                </button>
+
+            </div>
+
+            <p id="error" class="text-red-400 mt-3 text-sm"></p>
+
+        </section>
+
+
+     
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+           
+            <div class="lg:col-span-2">
+                <div class="weather-card rounded-2xl p-8 mb-6 relative overflow-hidden">
+
+                    <div class="flex justify-between items-center">
+
+                        <div>
+
+                            <h2 id="cityName"
+                                class="text-2xl font-bold mb-2">
+                                Janakpur, Nepal
+                            </h2>
+
+                            <p id="date" class="text-gray-200 text-sm">
+                                Tuesday, December 6, 2026
+                            </p>
+
+                        </div>
+
+                        <div class="text-center">
+
+                            <span class="text-5xl">☀️</span>
+
+                        </div>
+
+                        <h1 id="temperature"
+                            class="text-6xl md:text-7xl font-bold">
+                            20°
+                        </h1>
+
+                    </div>
+
+                </div>
+
+
+               
+                <h3 class="text-gray-300 mb-4 font-semibold">
+                    Today's Highlights
+                </h3>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+
+                    <div class="glass rounded-xl p-5 weather-item">
+
+                        <p class="text-gray-300 text-sm">Feels Like</p>
+
+                        <h2 class="text-2xl mt-3" id="feels">
+                            18°
+                        </h2>
+
+                    </div>
+
+                    <div class="glass rounded-xl p-5 weather-item">
+
+                        <p class="text-gray-300 text-sm">Humidity</p>
+
+                        <h2 class="text-2xl mt-3" id="humidity">
+                            46%
+                        </h2>
+
+                    </div>
+
+                    <div class="glass rounded-xl p-5 weather-item">
+
+                        <p class="text-gray-300 text-sm">Wind</p>
+
+                        <h2 class="text-2xl mt-3" id="wind">
+                            14 km/h
+                        </h2>
+
+                    </div>
+
+                    <div class="glass rounded-xl p-5 weather-item">
+
+                        <p class="text-gray-300 text-sm">Precipitation</p>
+
+                        <h2 class="text-2xl mt-3" id="rain">
+                            0 mm
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+               
+                <h3 class="text-gray-300 mb-4 font-semibold">
+                    Daily Forecast
+                </h3>
+
+                <div class="grid grid-cols-4 md:grid-cols-7 gap-3">
+
+                    <div class="glass rounded-xl p-3 text-center weather-item">
+                        <p class="text-sm">Tue</p>
+                        <p class="text-2xl my-4">🌧️</p>
+                        <p class="text-sm">20°</p>
+                        <p class="text-gray-400 text-xs">14°</p>
+                    </div>
+
+                    <div class="glass rounded-xl p-3 text-center weather-item">
+                        <p class="text-sm">Wed</p>
+                        <p class="text-2xl my-4">🌧️</p>
+                        <p class="text-sm">21°</p>
+                        <p class="text-gray-400 text-xs">15°</p>
+                    </div>
+
+                    <div class="glass rounded-xl p-3 text-center weather-item">
+                        <p class="text-sm">Thu</p>
+                        <p class="text-2xl my-4">☀️</p>
+                        <p class="text-sm">24°</p>
+                        <p class="text-gray-400 text-xs">14°</p>
+                    </div>
+
+                    <div class="glass rounded-xl p-3 text-center weather-item">
+                        <p class="text-sm">Fri</p>
+                        <p class="text-2xl my-4">🌤️</p>
+                        <p class="text-sm">25°</p>
+                        <p class="text-gray-400 text-xs">13°</p>
+                    </div>
+
+                    <div class="glass rounded-xl p-3 text-center weather-item">
+                        <p class="text-sm">Sat</p>
+                        <p class="text-2xl my-4">⛈️</p>
+                        <p class="text-sm">21°</p>
+                        <p class="text-gray-400 text-xs">15°</p>
+                    </div>
+
+                    <div class="glass rounded-xl p-3 text-center weather-item">
+                        <p class="text-sm">Sun</p>
+                        <p class="text-2xl my-4">🌧️</p>
+                        <p class="text-sm">25°</p>
+                        <p class="text-gray-400 text-xs">16°</p>
+                    </div>
+
+                    <div class="glass rounded-xl p-3 text-center weather-item">
+                        <p class="text-sm">Mon</p>
+                        <p class="text-2xl my-4">🌤️</p>
+                        <p class="text-sm">24°</p>
+                        <p class="text-gray-400 text-xs">15°</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+           
+            <div class="glass rounded-2xl p-5">
+
+                <h2 class="text-xl font-bold mb-6">
+                    Hourly Forecast
+                </h2>
+
+                <div class="space-y-3">
+
+                    <div class="flex justify-between items-center bg-white/10 p-4 rounded-xl">
+                        <span>☁️ 3 PM</span>
+                        <span>20°</span>
+                    </div>
+
+                    <div class="flex justify-between items-center bg-white/10 p-4 rounded-xl">
+                        <span>🌤️ 4 PM</span>
+                        <span>20°</span>
+                    </div>
+
+                    <div class="flex justify-between items-center bg-white/10 p-4 rounded-xl">
+                        <span>☀️ 5 PM</span>
+                        <span>20°</span>
+                    </div>
+
+                    <div class="flex justify-between items-center bg-white/10 p-4 rounded-xl">
+                        <span>☁️ 6 PM</span>
+                        <span>19°</span>
+                    </div>
+
+                    <div class="flex justify-between items-center bg-white/10 p-4 rounded-xl">
+                        <span>🌧️ 7 PM</span>
+                        <span>18°</span>
+                    </div>
+
+                    <div class="flex justify-between items-center bg-white/10 p-4 rounded-xl">
+                        <span>🌫️ 8 PM</span>
+                        <span>18°</span>
+                    </div>
+
+                    <div class="flex justify-between items-center bg-white/10 p-4 rounded-xl">
+                        <span>☁️ 9 PM</span>
+                        <span>17°</span>
+                    </div>
+
+                    <div class="flex justify-between items-center bg-white/10 p-4 rounded-xl">
+                        <span>☁️ 10 PM</span>
+                        <span>17°</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER -->
+        <footer class="text-center text-gray-500 text-sm mt-12">
+
+            <p>© 2026 Weather Now. Manisha Das 🤍 </p>
+
+        </footer>
+
+    </div>
+
+
+                  
+</body>
+</html>

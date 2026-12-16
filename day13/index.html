@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sign-up page</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        *{
+            margin: 0;
+            padding: o;
+            box-sizing: border-box;
+        }
+        .box{
+            width: 700px;
+            height: 400px;
+            display: flex;
+            flex-direction: row;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0,2);
+
+        }
+        .left{
+            width: 350px;
+            height: 100%;
+            background-color: rgb(253, 42, 5);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 30px;
+           
+        }
+         .left h1{
+                font-size: 32px;
+                margin-bottom: 25px;
+            }
+            .left p{
+                font-size: 14px;
+                line-height: 1.6;
+                margin-bottom: 30px;
+            }
+            .SIGNIN{
+                padding: 12px, 45px;
+                border: 2px solid white;
+                border-radius: 30px;
+                background: transparent;
+                color: white;
+                font-weight: bold;
+                cursor: pointer;
+            }
+
+        .right{
+            width: 350px;
+            height: 100%;
+            background-color: rgb(102, 95, 95);
+             flex-direction: column;
+            padding: 40px;
+            align-items: center;
+            justify-content: center;
+            display: flex;
+
+        }
+        .right h1{
+            font-size: 32px;
+            margin-bottom: 25px;
+        }
+        .social{
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .social button{
+            width: 40px;
+            height: 40px;
+            border: 1px solid #ddd;
+            border-radius: 50%;
+            background:white;
+            cursor: pointer;
+            gap: 3;
+
+        }
+        .right p{
+            color: gray;
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+        form{
+            width: 100%;
+        }
+
+        input{
+            width: 100 %;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: none;
+            background: #eee;
+            outline: none;
+                }
+
+                .signup{
+                    display: block;
+                    width: 140px;
+                    padding: 12px;
+                    margin: 10px auto;
+                    border: none;
+                    border-radius: 30px;
+                    background: #ff4145;
+                    color: white;
+                    font-weight: bold;
+                    cursor: pointer;
+                }
+        /* .smallBox{
+            width: 20px;
+            height: 20px;
+            background-color: white;
+           
+        } */
+    </style>
+</head>
+
+<body class="bg-gray-200 min-h-screen flex items-center justify-center">
+
+    <div class="box bg-red-400 text-white flex">
+        <div class="left">
+            <h1>Welcome Back!</h1>
+            <p>To keep connected with us please login 
+                <br>
+            with your personal info</p>
+            <button class="sign-in">SIGN IN</button>
+        </div>
+
+
+        <div class="right">
+            <h1>Create Acount</h1>
+            <div class="Social">
+                <button>f</button>
+                <button>G+</button>
+                <button>in</button>
+            </div>
+            <p>or use your email for registration</p>
+            <form>
+                <input type="text" placeholder="Name">
+                <input type="email" placeholder="Email">
+                <input type="password" pattern="Password">
+                <button class="signup"> SIGN UP</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+
+</html>

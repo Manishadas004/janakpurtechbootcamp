@@ -1,0 +1,108 @@
+*{
+    box-sizing: border-box;
+    margin: ;
+    padding: 0;
+}
+body{
+    font-family: Arial,sans-serif;
+    background: #ff4f6f;
+    color: #1f2937;
+}
+header{
+    background: #1e3a8a;
+    height: 60px;
+    text-align: center;
+    font-weight: bold;
+}
+main{
+    padding: 30px 20px;
+}
+.box{
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    margin: 0 auto 30px;
+    padding: 24px;
+}
+.profile{
+    max-width: 400px;
+    text-align: center;
+
+}
+.prifile img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #e0e7ff;
+}
+.profile h1{
+    color: #1e3a8a;
+    margin: 10px 0 4px;
+    font-size: 22px;
+}
+.profile.role{
+    color: #6b7280;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+.profile p{
+    line-height: 1.6;
+}
+mark{
+    background: yellow;
+}
+.skills{
+    max-width: 480px;
+}
+.skills h2{
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+.skllls ol{
+    padding-left: 40px;
+    line-height: 1.9;
+}
+.contact{
+    max-width: 550px;
+}
+.contact h2{
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+.row{
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 14px;
+}
+.row label{
+    width: 70px;
+    text-align: right;
+    font-weight: bold;
+    font-size: 14px;
+  
+    padding-top: 10px;
+}
+.row input, row textarea{
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+}
+.contact button{
+    margin-left: 86px;
+    background: #1e3a8a;
+    color: #fff;
+    border: 0;
+    padding: 10px 24px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+footer{
+    background: #1e3a8a;
+    color: #e0e7ff;
+    text-align: center;
+    padding: 16px;
+    font-size: 13px;
+}
