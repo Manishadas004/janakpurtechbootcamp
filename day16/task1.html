@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cards</title>
+ 
+   <style>
+    .cards{
+        border: 2px solid gray    }
+   </style>
+
+
+</head>
+<body>
+   <h2>Cards</h2>
+    <p class="cards"> Card 1</p>
+    <p class="cards"> card 2</p>
+    <p class="cards"> card 3</p>
+
+
+    <script>
+        let cards = document.querySelectorAll(".cards");
+
+        cards[0].style.color = "red";
+        cards[1].style.color = "blue";
+        cards[2].style.color = "orange";
+
+        console.log(cards.length);
+    </script>
+</body>
+</html>

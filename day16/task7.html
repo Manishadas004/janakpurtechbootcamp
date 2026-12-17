@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h2>My Shopping Cart</h2>
+
+<input type="text" id="itemName" placeholder="Enter item name">
+
+<input type="number" id="itemPrice" placeholder="Enter price">
+
+<button id="addCart">Add to Cart</button>
+
+<p id="message"></p>
+
+<h3>Cart Items:</h3>
+
+<ul id="cartList"></ul>
+
+<h3 id="total">Total: Rs 0</h3>
+
+<script>
+
+    let total = 0;
+
+    let nameInput = document.getElementById("itemName");
+    let priceInput = document.getElementById("itemPrice");
+
+    let button = document.getElementById("addCart");
+    let cartList = document.getElementById("cartList");
+
+    let message = document.getElementById("message");
+    let totalDisplay = document.getElementById("total");
+
+    button.addEventListener("click", function() {
+
+        let name = nameInput.value.trim();
+        let price = Number(priceInput.value);
+
+        if (name == "" || priceInput.value.trim() == "") {
+
+            message.innerHTML = "Please fill both fields";
+            message.style.color = "red";
+
+            setTimeout(function() {
+                message.style.display = "none";
+            }, 2000);
+
+            return;
+        }
+
+        let li = document.createElement("li");
+
+        li.innerHTML = name + " - Rs " + price;
+
+        cartList.appendChild(li);
+
+        total = total + price;
+
+        totalDisplay.innerHTML = "Total: Rs " + total;
+
+        message.style.display = "block";
+        message.innerHTML = name + " added to cart";
+        message.style.color = "green";
+
+        setTimeout(function() {
+            message.style.display = "none";
+        }, 2000);
+
+        nameInput.value = "";
+        priceInput.value = "";
+
+    });
+
+</script>
+    
+</body>
+</html>
